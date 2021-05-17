@@ -199,6 +199,7 @@ output:
 GET /api/v1/calendars/{calendar_id}
 ```
 
+output: 
 ```
 {
     "id": "e99b4cdb-5216-4888-a43e-b6f02f0f9f14",
