@@ -128,6 +128,7 @@ output:
 GET /api/v1/groups/{group_id}
 ```
 
+output: 
 ```
 {
     "id": "ae6be9b6-59c9-46a7-8e99-4ef086afd006",
