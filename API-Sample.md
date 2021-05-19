@@ -172,6 +172,67 @@ output:
 }
 ```
 
+## Add calendar to group
+```
+POST api/v1/groups/add-calendar
+
+{
+    "group_id": "a2f636c8-4e5a-4714-90e3-83eab7dec417",
+    "calendar_id": "8bee517e-a7d4-4120-985e-4dc9acce513e"
+}
+```
+
+output:
+```
+{
+    "message": "Add calendar to group success",
+    "calendar_id": "8bee517e-a7d4-4120-985e-4dc9acce513e"
+}
+```
+
+## Get group owned calendars
+```
+GET /api/v1/groups/{group_id}/calendars
+```
+
+output:
+```
+[
+    {
+        "id": "8bee517e-a7d4-4120-985e-4dc9acce513e",
+        "summary": "sample calendar",
+        "description": "sample description",
+        "location": "NTHU",
+        "time_zone": "Asia/Taipei",
+        "access_role": ""
+    }
+]
+```
+
+## Get group common busy time
+```
+Get GET /api/v1/groups/{group_id}/common-busy-time
+```
+
+```
+[
+    {
+        "id": null,
+        "gid": null,
+        "status": null,
+        "summary": null,
+        "description": null,
+        "location": null,
+        "start_date": null,
+        "start_date_time": "2021-04-19 09:00:00 +0800",
+        "start_time_zone": null,
+        "end_date": null,
+        "end_date_time": "2021-04-19 18:00:00 +0800",
+        "end_time_zone": null
+    }
+]
+```
+
 # Calendar
 ## Create
 ```
