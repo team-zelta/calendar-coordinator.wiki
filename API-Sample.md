@@ -214,6 +214,7 @@ output:
 Get GET /api/v1/groups/{group_id}/common-busy-time
 ```
 
+output:
 ```
 [
     {
