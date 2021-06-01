@@ -211,8 +211,9 @@ output:
 
 ## Get group common busy time
 ```
-Get GET /api/v1/groups/{group_id}/common-busy-time
+Get GET /api/v1/groups/{group_id}/common-busy-time/{calendar_mode}/{year}-{month}-{day}
 ```
+* calendar_mode: week, day
 
 output:
 ```
@@ -230,6 +231,58 @@ output:
         "end_date": null,
         "end_date_time": "2021-04-19 18:00:00 +0800",
         "end_time_zone": null
+    }
+]
+```
+
+## Get group all events
+```
+Get GET /api/v1/groups/{group_id}/events/{calendar_mode}/{year}-{month}-{day}
+```
+* calendar_mode: week, day
+
+output:
+```
+[
+    {
+        "calendar_id": "01f8ad42-1710-4e8e-8cd4-64d13276278c",
+        "events": [
+            {
+                "id": "5d9f9479-7b77-423d-b5a1-42b19aaab935",
+                "calendar_id": "01f8ad42-1710-4e8e-8cd4-64d13276278c",
+                "gid": "abc001",
+                "status": "confirmed",
+                "summary": "Project Meeting",
+                "description": "Discuss the progress of the project.",
+                "location": "NTHU",
+                "start_date": null,
+                "start_date_time": "2021-06-01 01:00:00 +0800",
+                "start_time_zone": "Asia/Taipei",
+                "end_date": null,
+                "end_date_time": "2021-06-01 03:00:00 +0800",
+                "end_time_zone": "Asia/Taipei"
+            }
+        ]
+    },
+    {
+        "calendar_id": "24d6ac72-75ca-4a2a-ae87-731d71419d1d",
+        "events": [
+            {
+                "id": "06be3d9c-a700-43b2-9997-7888de67a3af",
+                "calendar_id": "24d6ac72-75ca-4a2a-ae87-731d71419d1d",
+                "gid": "abc001",
+                "status": "confirmed",
+                "summary": "Project Meeting",
+                "description": "Discuss the progress of the project.",
+                "location": "NTHU",
+                "start_date": null,
+                "start_date_time": "2021-05-31 22:00:00 +0800",
+                "start_time_zone": "Asia/Taipei",
+                "end_date": null,
+                "end_date_time": "2021-06-01 01:00:00 +0800",
+                "end_time_zone": "Asia/Taipei"
+            }
+        ]
     }
 ]
 ```
